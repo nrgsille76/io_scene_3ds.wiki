@@ -186,9 +186,11 @@ The material mappings are defined as following:
 *An example of a 3ds file with all image maps imported.*
 
 
- >  ***All texture filenames are limited to the 8.3 DOS format***
->>   *means that the name of the image texture can only be 8 characters long, others will be stripped away.*
-<br>
+> **Note**  
+>  
+>>  ***All texture filenames are limited to the DOS 8.3 format***  
+>>   *means that the name of the image texture can only be 12 characters long, others will be stripped away.*
+<br>  
 
 ## Meshes
 
