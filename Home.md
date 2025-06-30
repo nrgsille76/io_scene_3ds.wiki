@@ -274,7 +274,6 @@ The exporter can write the keyframes of the timeline to an animated 3ds file.
 ## Materials and Textures
 
 Not all material settings are supported by other importers for example shin2 and shin3. Material names are limited to 36 characters. Textures are always linked and have to be stored together with the .3ds, they can not be packed into a 3ds file.
-Mesh
 
 
 ## Meshes
