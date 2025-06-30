@@ -267,3 +267,16 @@ The importer can read the keyframes, they will be added to the timeline.
 Most animations will play, but the transformations may not be correct,
 some axes or rotations can be inverted. It depends on how it was exported from other applications.
 The exporter can write the keyframes of the timeline to an animated 3ds file.
+
+
+# Limitations
+
+## Materials and Textures
+
+Not all material settings are supported by other importers for example shin2 and shin3. Material names are limited to 36 characters. Textures are always linked and have to be stored together with the .3ds, they can not be packed into a 3ds file.
+Mesh
+
+
+## Meshes
+
+A mesh is limited to 65535 Triangles, bigger meshes can not be saved into a .3ds and will be skipped. This limit also applies to vertices and UV coordinates. Modifiers have to be applied to the mesh otherwise the transformations will not be exported.
