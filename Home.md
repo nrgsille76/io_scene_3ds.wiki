@@ -10,7 +10,7 @@
 &nbsp;&nbsp; `File --> Import/Export --> Autodesk 3DS (.3ds)`  
 
 **Version**  
-&nbsp;&nbsp; 2.7.2  
+&nbsp;&nbsp; 2.8.3   
 
 **Authors**  
 &nbsp;&nbsp; Bob Holcomb, Campbell Barton, Sebastian Schrand  
@@ -180,9 +180,16 @@ The material mappings are defined as following:
 - 3ds Opacity Map <-> blender Alpha Texture
 - 3ds Self Illumination Map <-> blender Emission Texture
 - 3ds Bump Map <-> blender Normal Map (tangent space)
-- 3ds Tex2 Map <-> blender Color Texture (connect to mix-shader)
+- 3ds Tex2 Map <-> blender Color Texture (connect to color-mixer)
+- 3ds Diffuse Mask <-> blender Color Texture Mask (color-mix factor)
+- 3ds Opacity Mask <-> blender Transmission Texture
+- 3ds Bump Mask <-> blender NormalMap Strength Texture
+- 3ds Shininess Mask <-> blender Sheen Weight Texture
+- 3ds Specular Mask <-> blender Specular Level Texture
+- 3ds Self Illumination Mask <-> blender Emission Strength Texture
+- 3ds Reflection Mask <-> blender Coat Weight Texture
 
-![3DS Shader Nodes](https://projects.blender.org/extensions/io_scene_3ds/raw/branch/main/manual/images/addons_io_3ds_shader-nodes.jpg "3DS Shader Nodes")
+![3DS Shader Nodes](https://github.com/nrgsille76/io_scene_3ds/blob/main/manual/images/addons_io_3ds_material-nodes.jpg "3DS Shader Nodes")
 *An example of a 3ds file with all image maps imported.*
 
 
@@ -227,7 +234,7 @@ has to be connected to a valid input:
 - 3ds Layered Fog <-> blender Volume Scatter
 - 3ds Distance Cue <-> blender MapRange Node
 
-![3DS World Nodes](https://projects.blender.org/extensions/io_scene_3ds/raw/branch/main/manual/images/addons_io_3ds_world-nodes.jpg "3DS World Nodes")  
+![3DS World Nodes](https://github.com/nrgsille76/io_scene_3ds/blob/main/manual/images/addons_io_3ds_world-nodes.jpg "3DS World Nodes")  
 *An example of a 3ds file with all world nodes imported.*
 
 
@@ -243,9 +250,8 @@ The x/y scale of a spotlight will be exported in an aspect ratio chunk,
 the importer can calculate it back to x/y scale.
 The target data is calculated to Z and X axis angle for pan and tilt, Y is used for the roll angle.
 
-![3DS Light Nodes](https://projects.blender.org/extensions/io_scene_3ds/raw/branch/main/manual/images/addons_io_3ds_light-nodes.jpg "3DS Light Nodes")  
-
-   An example of a 3ds file with all light nodes imported.
+![3DS Light Nodes](https://github.com/nrgsille76/io_scene_3ds/blob/main/manual/images/addons_io_3ds_light-nodes.jpg "3DS Light Nodes")  
+*An example of a 3ds file with all light nodes imported.*
 
 
 ## Cameras
