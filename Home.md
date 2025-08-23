@@ -10,7 +10,7 @@
 &nbsp;&nbsp; `File --> Import/Export --> Autodesk 3DS (.3ds)`  
 
 **Version**  
-&nbsp;&nbsp; 2.8.6   
+&nbsp;&nbsp; 2.8.8   
 
 **Authors**  
 &nbsp;&nbsp; Bob Holcomb, Campbell Barton, Sebastian Schrand  
@@ -90,6 +90,9 @@ It is recommended to apply all transformations (especially rotation and scale) b
 transformations in 3ds are part of animations and may not be correctly imported again without apply transform.
 
 ### Include
+
+#### Invisible
+   When checked, also invisible objects are exported. Otherwise export visible objects only.
 
 #### Selection
    When checked, only selected objects are exported. Otherwise export all objects in the scene.
